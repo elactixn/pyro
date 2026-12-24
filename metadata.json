@@ -1,0 +1,6 @@
+{
+  "name": "Pyro Empire",
+  "description": "Realistic walkable 3D Firework Maker and Global Festival Tycoon across Manila Bay, Sydney Harbour, Tokyo Sumidagawa, Dubai Waterfront, and Montreal Old Port.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
